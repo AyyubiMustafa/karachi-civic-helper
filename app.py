@@ -3,7 +3,7 @@ from google import genai
 from admin import show_dashboard
 st.set_page_config(page_title="Karachi Civic Helper",page_icon="🏙️",layout="wide")
 st.markdown('''<style>
-.stApp{background:linear-gradient(135deg,#ecfdf5,#dbeafe);color:#0f172a;color:#0f172a}
+.stApp{background:linear-gradient(135deg,#0f172a,#065f46);color:white}
 h1{color:#34d399!important;font-size:48px}
 .stButton button{background:#34d399;color:white;border-radius:12px;padding:12px 24px;font-weight:bold}
 [data-testid='stSidebar']{background:#020617}[data-testid='stSidebar'] *{color:white!important}
@@ -18,7 +18,7 @@ if os.path.exists(".env"):
  for line in open(".env"):
   if line.startswith("GEMINI_API_KEY="): api_key=line.split("=",1)[1].strip()
 if st.session_state.user=="":
- st.title("🏙️ Karachi Civic Helper"); st.write("Report civic issues in 10 seconds")
+ st.title("🏙️ Karachi Civic Helper"); st.write("Welcome to Karachi Civic Helper. Report local problems, track complaints and help improve your community.")
  tab1,tab2=st.tabs(["User Side","Government Admin"])
  with tab2:
   st.write("Government login only: admin@karachi.pk")
