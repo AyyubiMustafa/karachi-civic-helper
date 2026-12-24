@@ -30,7 +30,7 @@ if st.session_state.user=="":
   else: st.error("Wrong email or password")
  st.stop()
 st.title("🏙️ Karachi Civic Helper"); st.caption("Welcome "+st.session_state.user)
-menu=["Home","Report","My Reports","AI Chat","Dashboard"] if st.session_state.user=="admin@karachi.pk" else ["Home","Report","My Reports","AI Chat"]
+menu=["Home","AI Chat","Dashboard"] if st.session_state.user=="admin@karachi.pk" else ["Home","Report","My Reports","AI Chat"]
 page=st.sidebar.radio("Menu",menu)
 if st.sidebar.button("Logout"): st.session_state.user=""; st.rerun()
 if page=="Report":
