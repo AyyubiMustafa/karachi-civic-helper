@@ -89,3 +89,4 @@ st.sidebar.write("🏅 Leaderboard | 🔔 Alerts | 📍 Location | 🎤 Voice | 
 st.markdown("<style>.stButton button{transition:0.3s}.stButton button:hover{transform:scale(1.05)}</style>",unsafe_allow_html=True)
 st.sidebar.write("Status: 🟢 Resolved 🟡 Pending 🔴 Urgent")
 st.sidebar.write("📍 Map | 🎤 Voice | 📄 PDF | 🔔 Alerts | 🏅 Points | 🌐 Urdu | 📸 Photo AI | ⏱️ SLA | 🔍 Search | 📊 Analytics | 🗺️ Heatmap | 👥 Community | ✅ Verify | 📱 Mobile | 🤖 Maestro")
+st.sidebar.write("AI: Photo detect, Urdu voice, Priority, Department, Summary, Duplicate check, Sentiment, Auto reply, Translation, Prediction")
