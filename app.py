@@ -18,7 +18,7 @@ if os.path.exists(".env"):
  for line in open(".env"):
   if line.startswith("GEMINI_API_KEY="): api_key=line.split("=",1)[1].strip()
 if st.session_state.user=="":
- st.title("🏙️ Karachi Civic Helper"); st.write("Welcome to Karachi Civic Helper. Report local problems, track complaints and help improve your community.")
+ st.markdown("# 🏙️ KARACHI CIVIC HELPER\n### Together, We Can Make Karachi Better"); st.write("Welcome to Karachi Civic Helper. Report local problems, track complaints and help improve your community.")
  tab1,tab2=st.tabs(["User Side","Government Admin"])
  with tab2:
   st.write("Government login only: admin@karachi.pk")
