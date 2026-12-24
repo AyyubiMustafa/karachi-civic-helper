@@ -3,7 +3,7 @@ from google import genai
 from admin import show_dashboard
 st.set_page_config(page_title="Karachi Civic Helper",page_icon="🏙️",layout="wide")
 st.markdown('''<style>
-.stApp{background:linear-gradient(135deg,#0f172a,#065f46);color:white}
+.stApp{background:linear-gradient(135deg,#020617,#064e3b,#0f766e);color:white}
 h1{color:#34d399!important;font-size:48px}
 .stButton button{background:#34d399;color:white;border-radius:12px;padding:12px 24px;font-weight:bold}
 [data-testid='stSidebar']{background:#020617}[data-testid='stSidebar'] *{color:white!important}
